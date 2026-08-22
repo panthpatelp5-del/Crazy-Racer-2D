@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div id="shop" style="display:none;">
+  <h2>Car Shop</h2>
+  <div id="skins">
+    <button onclick="buySkin('redCar', 100)">Buy Red Car - 100 Coins</button>
+    <button onclick="buySkin('blueCar', 150)">Buy Blue Car - 150 Coins</button>
+  </div>
+</div>
+
+<button id="shopBtn">Open Shop</button>
+<div id="game">
+  <img id="car" src="default.png" width="100">
+</div>
+<script>
+let coins = parseInt(localStorage.getItem("coins")) || 200; // example starting coins
+let unlockedSkins = JSON.parse(localStorage.getItem("unlockedSkins")) || [];
+let selectedSkin = localStorage.getItem("selectedSkin") || "default.png";
+
+document.getElementById("car").src = selectedSkin;
+
+// Show shop only when button clicked
+document.getElementById("shopBtn").addEventListener("click", () => {
+  let shop = document.getElementById("shop");
+  shop.style.display = shop.style.display === "none" ? "block" : "none";
+});
+
+// Buy skin function
+function buySkin(skinName, cost) {
+  if (unlockedSkins.includes(skinName)) {
+    selectSkin(skinName); // already bought → just select
+    return;
+  }
+
+  if (coins >= cost) {
+    coins -= cost;
+    unlockedSkins.push(skinName);
+    localStorage.setItem("coins", coins);
+    localStorage.setItem("unlockedSkins", JSON.stringify(unlockedSkins));
+    alert(`${skinName} purchased!`);
+    selectSkin(skinName);
+  } else {
+    alert("Not enough coins!");
+  }
+}
+
+// Select skin (apply to car)
+function selectSkin(skinName) {
+  let carImg = {
+    redCar: "redcar.png",
+    blueCar: "bluecar.png",
+    default: "default.png"
+  };
+
+  let selected = carImg[skinName] || "default.png";
+  document.getElementById("car").src = selected;
+
+  localStorage.setItem("selectedSkin", selected);
+}
+
+</script>
+</body>
+</html>

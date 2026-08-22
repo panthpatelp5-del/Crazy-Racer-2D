@@ -1,0 +1,361 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink&family=Permanent+Marker&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+body{
+    background: #302a9b;
+    background: linear-gradient(90deg, rgba(48, 42, 155, 1) 0%, rgba(148, 120, 208, 1) 30%, rgba(122, 184, 204, 1) 50%, rgba(148, 120, 208, 1) 70%, rgba(86, 83, 237, 1) 100%);
+    overflow: hidden;
+}
+@keyframes moveroad{
+    from{
+        transform: translateY(-99rem);
+    }
+    to{
+        transform: translateY(-31rem);
+    }
+}
+.move-road{
+    animation: moveroad 5s linear 1s infinite;
+}
+#logocrazyracers{
+    height: 20rem;
+    width: fit-content;
+    /* display: flex;
+    justify-self: center; */
+}
+.startmenuitemcon{
+    display: flex;
+    justify-content: center;
+}
+#playbtn{
+    height: 105px;
+    width: fit-content;
+    position: absolute;
+    top: 23rem;
+}
+#shopbtn{
+    height: 108px;
+    width: fit-content;
+    position: absolute;
+    top: 30rem;
+}
+#aboutbtn{
+    height: 110px;
+    width: fit-content;
+    position: absolute;
+    top: 37rem;
+}
+#ob1-black,
+#ob2-grey,
+#ob3-red,
+#ob4-white {
+    top: -5rem;
+    height: 5rem;
+    width: fit-content;
+    position: absolute;
+}
+#ob4-white{
+    position: absolute;
+}
+#ob3-red{
+    position: absolute;
+}
+#ob2-grey{
+    position: absolute;
+}
+#ob1-black{
+    position: absolute;
+}
+#road{
+    height: 500rem;
+    width: 25rem;
+    display: flex;
+    justify-self: center;
+}
+#user-car{
+    position: absolute;
+    top: 45rem;
+    left: 170px;
+    height: 9rem;
+    width: fit-content;
+}
+#afterplaycon{
+    display: flex;
+    justify-self: center;
+}
+#gamearea{
+    width: fit-content;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+    position: absolute;
+    left: 29rem;
+}
+.blur{
+    filter: blur(5px);
+    transition: filter 1s linear;
+}
+#gameovercon{
+    position: absolute;
+    top: 5rem;
+    left: 17rem;
+    justify-self: center;
+    align-self: center;
+    z-index: 1000;
+}
+#gameoverbg{
+    height: 50rem;
+}
+#gameoversign5{
+    transform: rotatez(-13deg);
+}
+#gameoversign1,
+#gameoversign2,
+#gameoversign3,
+#gameoversign4,
+#gameoversign5{
+    position: absolute;
+    top: 230px;
+    left: 12rem;
+    z-index: 2000;
+    height: 20rem;
+    width: 25rem;
+}
+#congra{
+    font-size: 3rem;
+    font-family: cursive;
+    position: absolute;
+    top: 435px;
+    left: 25rem;
+    z-index: 2000;
+    height: 20rem;
+    width: 25rem;
+}
+#accident,
+#success{
+    font-family: "Permanent Marker", cursive;
+    font-weight: initial;
+    position: absolute;
+    left: 36rem;
+    top: 315px;
+    z-index: 3000;
+    color: #000814;
+    font-size: 3rem;
+}
+#success{
+    font-family: "Permanent Marker", cursive;
+    font-weight: initial;
+    position: absolute;
+    left: 555px;
+    top: 305px;
+    z-index: 3000;
+    color: #000814;
+    font-size: 4rem;
+}
+#playagainbtn{
+    height: 4rem;
+    width: 16rem;
+    position: absolute;
+    left: 530px;
+    top: 555px;
+    z-index: 4000;
+}
+#nextbtn{
+    height: 4rem;
+    width: 16rem;
+    position: absolute;
+    left: 530px;
+    top: 555px;
+    z-index: 4000;
+}
+#homebtn{
+    position: absolute;
+    top: 553px;
+    left: 800px;
+    z-index: 4000;
+ }
+#locationcon{
+    height: 2rem;
+    width: 1075px;
+    border: 1px solid black;
+    position: absolute;
+    top: 3rem;
+    left: 100px;
+    z-index: 6000;
+}
+#barline{
+    height: 2rem;
+    width: fit-content;
+    position: absolute;
+    bottom: 2rem;
+    right: 1002px;
+    animation: move-line 60s linear 1s forwards;
+}
+#barcolor {
+  height: 100%;
+  width: 0;
+  background-color: #000000;
+  animation: fillBar 60s linear 1s forwards;
+}
+
+@keyframes fillBar {
+  from { width: 0; }
+  to   { width: 1075px; }
+}
+@keyframes move-line{
+    from{}
+    to{
+        transform: translateX(1075px);
+    }  
+}
+#start{
+    font-family: 'Lucida Sans';
+    position: absolute;
+    top: 2rem;
+}
+#end{
+    font-family:'Lucida Sans';
+    position: absolute;
+    top: 2rem;
+    right: 2px;
+}
+#leveltxt,
+#level{
+    display: flex;
+    justify-self: center;
+    font-size: xx-large;
+    color: white;
+    position: absolute;
+    bottom: 2rem;
+}
+#level{
+    position: absolute;
+    left: 37rem;
+}
+#aftershopbtn{
+    display: flex;
+    margin-top: 5rem;
+    height: 100%;
+    width: 100%;
+}
+#whitecar,
+#blackcar,
+#monghicar,
+#yellowcar,
+#purplecar{
+    border: 2px solid white;
+    transform: rotate(180deg);
+    display: flex;
+    height: 5rem;
+    width: fit-content;
+}
+#redcar{
+    border: 2px solid white;
+    transform: rotate(270deg);
+    margin-top: 9px;
+    margin-left: 1rem;
+    position: absolute;
+    top: -2rem;
+    right: 128px;
+    display: flex;
+    height: 214px;
+    width: 80px;
+}
+#blackcar{
+    position: absolute;
+    top: 12rem;
+    right: 55px;
+    display: flex;
+    height: 5rem;
+    width: fit-content;
+}
+#yellowcar{
+    position: absolute;
+    right: 52px;
+    top: 335px;
+}
+#purplecar{
+    position: absolute;
+    margin-top: 3px;
+    top: 30rem;
+    right: 46px;
+}
+#whitecar{
+    position: absolute;
+    right: 3rem;
+    top: 630px;
+}
+#monghicar{
+    position: absolute;
+    right: 54px;
+    bottom: 2rem;
+}
+#yellowcarcon,
+#blackcarcon,
+#redcarcon,
+#monghicarcon,
+#purplecarcon,
+#whitecarcon{
+    margin-left: 1rem;
+    height: fit-content;
+    width: fit-content;
+}
+#screen{
+    position: absolute;
+    left: 5rem;
+    bottom: 17rem;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    background-color: #fff;
+    height: 30rem;
+    width: 50rem;
+}
+#imgofselectedcar{
+    position: absolute;
+    align-self: center;
+    height: 257px;
+    width: 728px;
+}
+#backbtn{
+    position: absolute;
+    height: 108px;
+    top: 45rem;
+    left: 18rem;
+}
+#headingforabt{
+    display: flex;
+    justify-content: center;
+    font-size: 4rem;
+    font-family: "Permanent Marker", cursive;
+    color: #fff;
+}
+#pmaincontent{
+    color: #fff;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    font-family: "Permanent Marker", cursive;
+    font-size: 3rem;
+}
+#swamitxt{
+    color: #fff;
+    margin-top: 4rem;
+    display: flex;
+    justify-content: center;
+    font-family: "Permanent Marker", cursive;
+    font-size: 3rem;
+}
+#swami{
+    margin-top: 2rem;
+    color: #fff;
+    display: flex;
+    font-family: "Permanent Marker", cursive;
+    font-size: 3rem;
+    position: absolute;
+    top: 45rem;
+    left: 29rem;
+}
